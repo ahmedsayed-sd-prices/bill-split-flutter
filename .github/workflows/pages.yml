@@ -18,7 +18,7 @@ jobs:
       - run: flutter create --platforms web,android --project-name price_calc --org dev.asdigital .
       - run: flutter pub get
       - run: flutter test
-      - run: flutter build web --release --base-href /flutter-bill-split/
+      - run: flutter build web --release --base-href /bill-split-flutter/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web
